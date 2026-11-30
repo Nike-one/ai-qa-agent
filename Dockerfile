@@ -29,6 +29,7 @@ COPY package.json package-lock.json .npmrc ./
 RUN npm ci --no-audit --no-fund && npm cache clean --force
 COPY tsconfig.json ./
 COPY src ./src
+COPY bench ./bench
 
 # Non-root user that ships with the Playwright image.
 USER pwuser

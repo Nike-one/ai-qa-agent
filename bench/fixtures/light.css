@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 system-ui,sans-serif;background:#f4f5f7;color:#1d2330}
+header{background:#1d2330;color:#fff;padding:12px 24px}
+main{max-width:380px;margin:48px auto;background:#fff;padding:28px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+label{display:block;margin:14px 0 4px;font-weight:600}
+input{width:100%;padding:9px 10px;border:1px solid #c5cad3;border-radius:4px}
+button{margin-top:20px;width:100%;padding:10px;border:0;border-radius:4px;background:#2f6fde;color:#fff;font-weight:600;cursor:pointer}
+#flash{min-height:20px;margin-top:12px;color:#b3261e}
+footer{text-align:center;color:#6b7280;font-size:13px;margin:24px 0}

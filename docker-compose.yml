@@ -23,3 +23,13 @@ services:
       options:
         max-size: 10m
         max-file: "3"
+
+  # Phase 1 benchmark: docker compose run --rm bench
+  # Same image and limits as qa; ./bench is mounted so results land on the host.
+  bench:
+    extends:
+      service: qa
+    profiles: ["bench"]
+    command: ["node", "bench/run.ts"]
+    volumes:
+      - ./bench:/app/bench

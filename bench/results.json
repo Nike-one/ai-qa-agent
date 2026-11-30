@@ -1,0 +1,3237 @@
+{
+  "meta": {
+    "startedAt": "2026-11-30T17:33:25.802Z",
+    "finishedAt": "2026-11-30T17:35:21.009Z",
+    "runs": 5,
+    "warmup": 1,
+    "settleMs": 1000,
+    "cpus": 4,
+    "memoryLimitMb": 4096,
+    "memoryGuardMb": 3584,
+    "obscura": {
+      "binary": "obscura 0.2.7",
+      "reportedVersion": "145.0.0.0",
+      "flags": [
+        "--allow-private-network",
+        "--quiet"
+      ]
+    },
+    "chromium": {
+      "reportedVersion": "159.0.8154.6",
+      "binary": "chrome-headless-shell (what chromium.launch() runs by default when headless)",
+      "launch": "chromium.launch() defaults"
+    },
+    "playwright": "1.65.1",
+    "node": "v26.13.1"
+  },
+  "summary": {
+    "startupMs": {
+      "obscura": {
+        "median": 39.5,
+        "min": 37,
+        "max": 53.3,
+        "runs": [
+          41.8,
+          39.2,
+          39.5,
+          53.3,
+          37
+        ],
+        "warmup": [
+          47.3
+        ]
+      },
+      "chromium": {
+        "median": 86.8,
+        "min": 82.1,
+        "max": 100.6,
+        "runs": [
+          100.4,
+          86.8,
+          100.6,
+          85.4,
+          82.1
+        ],
+        "warmup": [
+          98.1
+        ]
+      }
+    },
+    "loadMs": {
+      "light": {
+        "obscura": {
+          "median": 17.7,
+          "min": 17.2,
+          "max": 18.4,
+          "runs": [
+            17.6,
+            17.2,
+            17.7,
+            18.4,
+            17.7
+          ],
+          "warmup": [
+            26
+          ]
+        },
+        "chromium": {
+          "median": 27.2,
+          "min": 24.1,
+          "max": 32.1,
+          "runs": [
+            25,
+            31.9,
+            27.2,
+            32.1,
+            24.1
+          ],
+          "warmup": [
+            36.7
+          ]
+        }
+      },
+      "heavy": {
+        "obscura": {
+          "median": 115.5,
+          "min": 112.5,
+          "max": 115.7,
+          "runs": [
+            114.4,
+            115.7,
+            115.5,
+            112.5,
+            115.7
+          ],
+          "warmup": [
+            116.6
+          ]
+        },
+        "chromium": {
+          "median": 192.9,
+          "min": 66.7,
+          "max": 222.9,
+          "runs": [
+            222.9,
+            193.2,
+            66.7,
+            190.6,
+            192.9
+          ],
+          "warmup": [
+            191.8
+          ]
+        }
+      }
+    },
+    "inPageLoadEventEndMs": {
+      "light": {
+        "obscura": {
+          "median": 14,
+          "min": 14,
+          "max": 15,
+          "runs": [
+            14,
+            14,
+            14,
+            15,
+            15
+          ],
+          "warmup": []
+        },
+        "chromium": {
+          "median": 24.8,
+          "min": 21.6,
+          "max": 29.3,
+          "runs": [
+            22.6,
+            29.3,
+            24.8,
+            28.9,
+            21.6
+          ],
+          "warmup": []
+        }
+      },
+      "heavy": {
+        "obscura": {
+          "median": 110,
+          "min": 108,
+          "max": 111,
+          "runs": [
+            109,
+            110,
+            111,
+            108,
+            111
+          ],
+          "warmup": []
+        },
+        "chromium": {
+          "median": 188.8,
+          "min": 63.7,
+          "max": 219.5,
+          "runs": [
+            219.5,
+            190.1,
+            63.7,
+            186.9,
+            188.8
+          ],
+          "warmup": []
+        }
+      }
+    },
+    "ram": {
+      "obscura": {
+        "idleRss": {
+          "median": 30.6,
+          "min": 30.6,
+          "max": 30.6,
+          "runs": [
+            30.6,
+            30.6,
+            30.6,
+            30.6,
+            30.6
+          ],
+          "warmup": []
+        },
+        "idlePss": {
+          "median": 29.9,
+          "min": 29.8,
+          "max": 29.9,
+          "runs": [
+            29.9,
+            29.9,
+            29.9,
+            29.8,
+            29.9
+          ],
+          "warmup": []
+        },
+        "heavyRss": {
+          "median": 55.3,
+          "min": 55.2,
+          "max": 56.5,
+          "runs": [
+            55.6,
+            55.3,
+            55.2,
+            56.5,
+            55.2
+          ],
+          "warmup": []
+        },
+        "heavyPss": {
+          "median": 54.5,
+          "min": 54.3,
+          "max": 55.7,
+          "runs": [
+            54.7,
+            54.5,
+            54.4,
+            55.7,
+            54.3
+          ],
+          "warmup": []
+        },
+        "idleProcs": 1,
+        "heavyProcs": 1
+      },
+      "chromium": {
+        "idleRss": {
+          "median": 380.1,
+          "min": 380,
+          "max": 380.2,
+          "runs": [
+            380,
+            380.1,
+            380.1,
+            380.2,
+            380.2
+          ],
+          "warmup": []
+        },
+        "idlePss": {
+          "median": 165.3,
+          "min": 165.2,
+          "max": 165.4,
+          "runs": [
+            165.3,
+            165.2,
+            165.3,
+            165.3,
+            165.4
+          ],
+          "warmup": []
+        },
+        "heavyRss": {
+          "median": 459.1,
+          "min": 458,
+          "max": 471.2,
+          "runs": [
+            471,
+            458.5,
+            471.2,
+            458,
+            459.1
+          ],
+          "warmup": []
+        },
+        "heavyPss": {
+          "median": 226.8,
+          "min": 226.3,
+          "max": 239,
+          "runs": [
+            239,
+            226.3,
+            238.8,
+            226.8,
+            226.7
+          ],
+          "warmup": []
+        },
+        "idleProcs": 6,
+        "heavyProcs": 6
+      }
+    },
+    "parallel": {
+      "obscura:1": {
+        "wallMs": {
+          "median": 155.9,
+          "min": 151.6,
+          "max": 156.5,
+          "runs": [
+            151.9,
+            155.9,
+            156.3,
+            151.6,
+            156.5
+          ],
+          "warmup": []
+        },
+        "peakContainerMb": {
+          "median": 132.1,
+          "min": 131.8,
+          "max": 132.6,
+          "runs": [
+            132.2,
+            132.1,
+            131.8,
+            132.1,
+            132.6
+          ],
+          "warmup": []
+        },
+        "peakAboveBaselineMb": {
+          "median": 16.8,
+          "min": 16.3,
+          "max": 17.3,
+          "runs": [
+            17.2,
+            16.3,
+            16.7,
+            16.8,
+            17.3
+          ],
+          "warmup": []
+        },
+        "peakAnonMb": {
+          "median": 126.7,
+          "min": 126.7,
+          "max": 127.2,
+          "runs": [
+            127.1,
+            126.7,
+            126.7,
+            126.7,
+            127.2
+          ],
+          "warmup": []
+        },
+        "loadedTreeRssMb": {
+          "median": 54.3,
+          "min": 54.3,
+          "max": 54.8,
+          "runs": [
+            54.7,
+            54.3,
+            54.3,
+            54.3,
+            54.8
+          ],
+          "warmup": []
+        },
+        "failures": 0
+      },
+      "chromium:1": {
+        "wallMs": {
+          "median": 295.2,
+          "min": 282.8,
+          "max": 326.7,
+          "runs": [
+            282.8,
+            283.9,
+            315.7,
+            295.2,
+            326.7
+          ],
+          "warmup": []
+        },
+        "peakContainerMb": {
+          "median": 211.6,
+          "min": 210.4,
+          "max": 218.5,
+          "runs": [
+            210.4,
+            211.6,
+            218.5,
+            211.1,
+            218.1
+          ],
+          "warmup": []
+        },
+        "peakAboveBaselineMb": {
+          "median": 96.5,
+          "min": 95.3,
+          "max": 103.4,
+          "runs": [
+            95.3,
+            96.5,
+            103.4,
+            95.7,
+            102.7
+          ],
+          "warmup": []
+        },
+        "peakAnonMb": {
+          "median": 195.8,
+          "min": 195.2,
+          "max": 207.9,
+          "runs": [
+            195.2,
+            195.8,
+            207.9,
+            195.6,
+            207.6
+          ],
+          "warmup": []
+        },
+        "loadedTreeRssMb": {
+          "median": 454.5,
+          "min": 453.5,
+          "max": 463.4,
+          "runs": [
+            454.4,
+            454.5,
+            463.4,
+            453.5,
+            462.8
+          ],
+          "warmup": []
+        },
+        "failures": 0
+      },
+      "obscura:5": {
+        "wallMs": {
+          "median": 438.6,
+          "min": 285.7,
+          "max": 640.3,
+          "runs": [
+            286.8,
+            438.6,
+            640.3,
+            554.9,
+            285.7
+          ],
+          "warmup": []
+        },
+        "peakContainerMb": {
+          "median": 206.5,
+          "min": 204.5,
+          "max": 208.1,
+          "runs": [
+            207.7,
+            204.5,
+            206,
+            206.5,
+            208.1
+          ],
+          "warmup": []
+        },
+        "peakAboveBaselineMb": {
+          "median": 90.5,
+          "min": 88.5,
+          "max": 92.1,
+          "runs": [
+            92.1,
+            88.5,
+            90.5,
+            90.4,
+            91.5
+          ],
+          "warmup": []
+        },
+        "peakAnonMb": {
+          "median": 197,
+          "min": 196,
+          "max": 199.3,
+          "runs": [
+            198.7,
+            196,
+            196.9,
+            197,
+            199.3
+          ],
+          "warmup": []
+        },
+        "loadedTreeRssMb": {
+          "median": 276,
+          "min": 274.6,
+          "max": 279.5,
+          "runs": [
+            277.8,
+            274.6,
+            276,
+            275.9,
+            279.5
+          ],
+          "warmup": []
+        },
+        "failures": 0
+      },
+      "chromium:5": {
+        "wallMs": {
+          "median": 1066.3,
+          "min": 694.8,
+          "max": 1317.8,
+          "runs": [
+            694.8,
+            1133.7,
+            1030.6,
+            1317.8,
+            1066.3
+          ],
+          "warmup": []
+        },
+        "peakContainerMb": {
+          "median": 618.1,
+          "min": 598.9,
+          "max": 643.6,
+          "runs": [
+            643.6,
+            618.1,
+            604.9,
+            631.1,
+            598.9
+          ],
+          "warmup": []
+        },
+        "peakAboveBaselineMb": {
+          "median": 502.4,
+          "min": 482.8,
+          "max": 528.3,
+          "runs": [
+            528.3,
+            502.4,
+            489.2,
+            514.5,
+            482.8
+          ],
+          "warmup": []
+        },
+        "peakAnonMb": {
+          "median": 561.2,
+          "min": 536.9,
+          "max": 587.1,
+          "runs": [
+            587.1,
+            561.2,
+            548.6,
+            573.9,
+            536.9
+          ],
+          "warmup": []
+        },
+        "loadedTreeRssMb": {
+          "median": 2291.7,
+          "min": 2273.2,
+          "max": 2324.1,
+          "runs": [
+            2324.1,
+            2291.7,
+            2278.8,
+            2308.8,
+            2273.2
+          ],
+          "warmup": []
+        },
+        "failures": 0
+      },
+      "obscura:10": {
+        "wallMs": {
+          "median": 514.3,
+          "min": 498.9,
+          "max": 561.6,
+          "runs": [
+            561.6,
+            502.9,
+            514.3,
+            498.9,
+            551.6
+          ],
+          "warmup": []
+        },
+        "peakContainerMb": {
+          "median": 329.3,
+          "min": 306.1,
+          "max": 332.3,
+          "runs": [
+            306.1,
+            307.7,
+            330.8,
+            329.3,
+            332.3
+          ],
+          "warmup": []
+        },
+        "peakAboveBaselineMb": {
+          "median": 188.2,
+          "min": 185.8,
+          "max": 188.8,
+          "runs": [
+            188.2,
+            188.8,
+            188,
+            185.8,
+            188.4
+          ],
+          "warmup": []
+        },
+        "peakAnonMb": {
+          "median": 314.7,
+          "min": 292.1,
+          "max": 317.5,
+          "runs": [
+            292.1,
+            293.8,
+            316.3,
+            314.7,
+            317.5
+          ],
+          "warmup": []
+        },
+        "loadedTreeRssMb": {
+          "median": 558.3,
+          "min": 556.7,
+          "max": 559.1,
+          "runs": [
+            558.3,
+            558.1,
+            558.6,
+            556.7,
+            559.1
+          ],
+          "warmup": []
+        },
+        "failures": 0
+      },
+      "chromium:10": {
+        "wallMs": {
+          "median": 1350.1,
+          "min": 1324.7,
+          "max": 1363.7,
+          "runs": [
+            1363.7,
+            1324.7,
+            1350.1,
+            1352.9,
+            1341.4
+          ],
+          "warmup": []
+        },
+        "peakContainerMb": {
+          "median": 1150.5,
+          "min": 1139.3,
+          "max": 1191.4,
+          "runs": [
+            1150.5,
+            1139.3,
+            1149.1,
+            1191.4,
+            1167.6
+          ],
+          "warmup": []
+        },
+        "peakAboveBaselineMb": {
+          "median": 1023.5,
+          "min": 1016.2,
+          "max": 1047.5,
+          "runs": [
+            1033.4,
+            1016.2,
+            1019.1,
+            1047.5,
+            1023.5
+          ],
+          "warmup": []
+        },
+        "peakAnonMb": {
+          "median": 1037.7,
+          "min": 1024.3,
+          "max": 1075.7,
+          "runs": [
+            1037.7,
+            1024.3,
+            1033.9,
+            1075.7,
+            1052.8
+          ],
+          "warmup": []
+        },
+        "loadedTreeRssMb": {
+          "median": 4613.8,
+          "min": 4590.8,
+          "max": 4629.3,
+          "runs": [
+            4620.6,
+            4590.8,
+            4591.5,
+            4629.3,
+            4613.8
+          ],
+          "warmup": []
+        },
+        "failures": 0
+      }
+    },
+    "remote": {
+      "obscura": {
+        "api": "performance.timing (legacy)",
+        "networkMs": {
+          "median": 857,
+          "min": 848,
+          "max": 873,
+          "runs": [
+            857,
+            853,
+            848,
+            873,
+            858
+          ],
+          "warmup": []
+        },
+        "processingMs": {
+          "median": 3576,
+          "min": 3332,
+          "max": 5012,
+          "runs": [
+            3332,
+            3339,
+            4795,
+            5012,
+            3576
+          ],
+          "warmup": []
+        },
+        "loadEventEndMs": {
+          "median": 4434,
+          "min": 4189,
+          "max": 5885,
+          "runs": [
+            4189,
+            4192,
+            5643,
+            5885,
+            4434
+          ],
+          "warmup": []
+        },
+        "wallMs": {
+          "median": 4441.3,
+          "min": 4195.8,
+          "max": 5891.7,
+          "runs": [
+            4195.8,
+            4198.9,
+            5650,
+            5891.7,
+            4441.3
+          ],
+          "warmup": []
+        }
+      },
+      "chromium": {
+        "api": "PerformanceNavigationTiming",
+        "networkMs": {
+          "median": 617.1,
+          "min": 570.5,
+          "max": 628.6,
+          "runs": [
+            628.6,
+            570.5,
+            626.8,
+            617.1,
+            570.5
+          ],
+          "warmup": []
+        },
+        "processingMs": {
+          "median": 2477.8,
+          "min": 2148,
+          "max": 7178.2,
+          "runs": [
+            7178.2,
+            2148,
+            3937.7,
+            2477.8,
+            2288.9
+          ],
+          "warmup": []
+        },
+        "loadEventEndMs": {
+          "median": 3094.9,
+          "min": 2718.5,
+          "max": 7806.8,
+          "runs": [
+            7806.8,
+            2718.5,
+            4564.5,
+            3094.9,
+            2859.4
+          ],
+          "warmup": []
+        },
+        "wallMs": {
+          "median": 3099.6,
+          "min": 2721.3,
+          "max": 7810.1,
+          "runs": [
+            7810.1,
+            2721.3,
+            4567.3,
+            3099.6,
+            2862.4
+          ],
+          "warmup": []
+        }
+      }
+    },
+    "checks": {
+      "light": {
+        "obscura": {
+          "check": {
+            "title": "Login (light fixture)",
+            "elements": 24,
+            "orderRows": 0,
+            "buttons": 1,
+            "lightJsRan": true
+          },
+          "pageErrors": []
+        },
+        "chromium": {
+          "check": {
+            "title": "Login (light fixture)",
+            "elements": 24,
+            "orderRows": 0,
+            "buttons": 1,
+            "lightJsRan": true
+          },
+          "pageErrors": []
+        }
+      },
+      "heavy": {
+        "obscura": {
+          "check": {
+            "title": "Catalog (heavy fixture)",
+            "elements": 5111,
+            "orderRows": 250,
+            "buttons": 500,
+            "lightJsRan": true
+          },
+          "pageErrors": []
+        },
+        "chromium": {
+          "check": {
+            "title": "Catalog (heavy fixture)",
+            "elements": 5111,
+            "orderRows": 250,
+            "buttons": 500,
+            "lightJsRan": true
+          },
+          "pageErrors": []
+        }
+      }
+    }
+  },
+  "raw": {
+    "startup": {
+      "startup": {
+        "obscura": [
+          41.79067099999975,
+          39.170248999999785,
+          39.519491999999445,
+          53.318968999999925,
+          36.97943200000009
+        ],
+        "chromium": [
+          100.3906049999996,
+          86.81617000000006,
+          100.57728700000007,
+          85.39159899999868,
+          82.10489099999904
+        ]
+      },
+      "idle": {
+        "obscura": [
+          {
+            "rssMb": 30.6,
+            "pssMb": 29.9,
+            "processes": 1
+          },
+          {
+            "rssMb": 30.6,
+            "pssMb": 29.9,
+            "processes": 1
+          },
+          {
+            "rssMb": 30.6,
+            "pssMb": 29.9,
+            "processes": 1
+          },
+          {
+            "rssMb": 30.6,
+            "pssMb": 29.8,
+            "processes": 1
+          },
+          {
+            "rssMb": 30.6,
+            "pssMb": 29.9,
+            "processes": 1
+          }
+        ],
+        "chromium": [
+          {
+            "rssMb": 380,
+            "pssMb": 165.3,
+            "processes": 6
+          },
+          {
+            "rssMb": 380.1,
+            "pssMb": 165.2,
+            "processes": 6
+          },
+          {
+            "rssMb": 380.1,
+            "pssMb": 165.3,
+            "processes": 6
+          },
+          {
+            "rssMb": 380.2,
+            "pssMb": 165.3,
+            "processes": 6
+          },
+          {
+            "rssMb": 380.2,
+            "pssMb": 165.4,
+            "processes": 6
+          }
+        ]
+      },
+      "warm": {
+        "obscura": [
+          47.31675800000005
+        ],
+        "chromium": [
+          98.148866
+        ]
+      }
+    },
+    "light": {
+      "runs": {
+        "obscura": [
+          {
+            "wallMs": 17.5763079999997,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 1,
+              "domContentLoadedEventEnd": 14,
+              "loadEventEnd": 14,
+              "raw": {
+                "navigationStart": 1796060019763,
+                "fetchStart": 1796060019763,
+                "responseEnd": 1796060019764,
+                "domLoading": 1796060019764,
+                "domInteractive": 1796060019776,
+                "domContentLoadedEventStart": 1796060019776,
+                "domContentLoadedEventEnd": 1796060019777,
+                "domComplete": 1796060019777,
+                "loadEventStart": 1796060019777,
+                "loadEventEnd": 1796060019777
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 17.219584999998915,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 1,
+              "domContentLoadedEventEnd": 14,
+              "loadEventEnd": 14,
+              "raw": {
+                "navigationStart": 1796060019859,
+                "fetchStart": 1796060019859,
+                "responseEnd": 1796060019860,
+                "domLoading": 1796060019860,
+                "domInteractive": 1796060019872,
+                "domContentLoadedEventStart": 1796060019873,
+                "domContentLoadedEventEnd": 1796060019873,
+                "domComplete": 1796060019873,
+                "loadEventStart": 1796060019873,
+                "loadEventEnd": 1796060019873
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 17.73490899999888,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 1,
+              "domContentLoadedEventEnd": 14,
+              "loadEventEnd": 14,
+              "raw": {
+                "navigationStart": 1796060020292,
+                "fetchStart": 1796060020292,
+                "responseEnd": 1796060020293,
+                "domLoading": 1796060020293,
+                "domInteractive": 1796060020305,
+                "domContentLoadedEventStart": 1796060020306,
+                "domContentLoadedEventEnd": 1796060020306,
+                "domComplete": 1796060020306,
+                "loadEventStart": 1796060020306,
+                "loadEventEnd": 1796060020306
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 18.43599500000164,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 1,
+              "domContentLoadedEventEnd": 15,
+              "loadEventEnd": 15,
+              "raw": {
+                "navigationStart": 1796060020364,
+                "fetchStart": 1796060020364,
+                "responseEnd": 1796060020365,
+                "domLoading": 1796060020365,
+                "domInteractive": 1796060020378,
+                "domContentLoadedEventStart": 1796060020378,
+                "domContentLoadedEventEnd": 1796060020379,
+                "domComplete": 1796060020379,
+                "loadEventStart": 1796060020379,
+                "loadEventEnd": 1796060020379
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 17.667069000000993,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 1,
+              "domContentLoadedEventEnd": 15,
+              "loadEventEnd": 15,
+              "raw": {
+                "navigationStart": 1796060020793,
+                "fetchStart": 1796060020793,
+                "responseEnd": 1796060020794,
+                "domLoading": 1796060020794,
+                "domInteractive": 1796060020807,
+                "domContentLoadedEventStart": 1796060020807,
+                "domContentLoadedEventEnd": 1796060020808,
+                "domComplete": 1796060020808,
+                "loadEventStart": 1796060020808,
+                "loadEventEnd": 1796060020808
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ],
+        "chromium": [
+          {
+            "wallMs": 25.021770999999717,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 2.8999996185302734,
+              "responseEnd": 3.3999996185302734,
+              "domContentLoadedEventEnd": 19.5,
+              "loadEventEnd": 22.59999942779541,
+              "raw": {
+                "name": "http://127.0.0.1:45059/light.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 22.59999942779541,
+                "navigationId": 6322,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.19999980926513672,
+                "domainLookupStart": 1.8000001907348633,
+                "domainLookupEnd": 1.8999996185302734,
+                "connectStart": 1.8999996185302734,
+                "secureConnectionStart": 0,
+                "connectEnd": 2.09999942779541,
+                "requestStart": 2.3000001907348633,
+                "responseStart": 2.8999996185302734,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 2.8999996185302734,
+                "responseEnd": 3.3999996185302734,
+                "transferSize": 1216,
+                "encodedBodySize": 916,
+                "decodedBodySize": 916,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 12,
+                "domContentLoadedEventStart": 18.699999809265137,
+                "domContentLoadedEventEnd": 19.5,
+                "domComplete": 22.59999942779541,
+                "loadEventStart": 22.59999942779541,
+                "loadEventEnd": 22.59999942779541,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 31.91834799999924,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 3.1999998092651367,
+              "responseEnd": 3.59999942779541,
+              "domContentLoadedEventEnd": 29.199999809265137,
+              "loadEventEnd": 29.300000190734863,
+              "raw": {
+                "name": "http://127.0.0.1:45059/light.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 29.300000190734863,
+                "navigationId": 150,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.3000001907348633,
+                "domainLookupStart": 1.6999998092651367,
+                "domainLookupEnd": 1.6999998092651367,
+                "connectStart": 1.6999998092651367,
+                "secureConnectionStart": 0,
+                "connectEnd": 1.8999996185302734,
+                "requestStart": 2.09999942779541,
+                "responseStart": 3.1999998092651367,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 3.1999998092651367,
+                "responseEnd": 3.59999942779541,
+                "transferSize": 1216,
+                "encodedBodySize": 916,
+                "decodedBodySize": 916,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 13.800000190734863,
+                "domContentLoadedEventStart": 28.399999618530273,
+                "domContentLoadedEventEnd": 29.199999809265137,
+                "domComplete": 29.300000190734863,
+                "loadEventStart": 29.300000190734863,
+                "loadEventEnd": 29.300000190734863,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 27.184428999999,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 2.40000057220459,
+              "responseEnd": 3,
+              "domContentLoadedEventEnd": 22.199999809265137,
+              "loadEventEnd": 24.800000190734863,
+              "raw": {
+                "name": "http://127.0.0.1:45059/light.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 24.800000190734863,
+                "navigationId": 7043,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.19999980926513672,
+                "domainLookupStart": 1.3000001907348633,
+                "domainLookupEnd": 1.5,
+                "connectStart": 1.5,
+                "secureConnectionStart": 0,
+                "connectEnd": 1.6000003814697266,
+                "requestStart": 1.8000001907348633,
+                "responseStart": 2.40000057220459,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 2.40000057220459,
+                "responseEnd": 3,
+                "transferSize": 1216,
+                "encodedBodySize": 916,
+                "decodedBodySize": 916,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 15,
+                "domContentLoadedEventStart": 21.300000190734863,
+                "domContentLoadedEventEnd": 22.199999809265137,
+                "domComplete": 24.800000190734863,
+                "loadEventStart": 24.800000190734863,
+                "loadEventEnd": 24.800000190734863,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 32.12558999999965,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 2.6000003814697266,
+              "responseEnd": 3.1000003814697266,
+              "domContentLoadedEventEnd": 28.90000057220459,
+              "loadEventEnd": 28.90000057220459,
+              "raw": {
+                "name": "http://127.0.0.1:45059/light.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 28.90000057220459,
+                "navigationId": 5035,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.10000038146972656,
+                "domainLookupStart": 1.4000005722045898,
+                "domainLookupEnd": 1.5,
+                "connectStart": 1.5,
+                "secureConnectionStart": 0,
+                "connectEnd": 1.7000007629394531,
+                "requestStart": 1.9000005722045898,
+                "responseStart": 2.6000003814697266,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 2.6000003814697266,
+                "responseEnd": 3.1000003814697266,
+                "transferSize": 1216,
+                "encodedBodySize": 916,
+                "decodedBodySize": 916,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 14.600000381469727,
+                "domContentLoadedEventStart": 28,
+                "domContentLoadedEventEnd": 28.90000057220459,
+                "domComplete": 28.90000057220459,
+                "loadEventStart": 28.90000057220459,
+                "loadEventEnd": 28.90000057220459,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 24.11420299999918,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 2.5,
+              "responseEnd": 2.8999996185302734,
+              "domContentLoadedEventEnd": 20.899999618530273,
+              "loadEventEnd": 21.59999942779541,
+              "raw": {
+                "name": "http://127.0.0.1:45059/light.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 21.59999942779541,
+                "navigationId": 5346,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.19999980926513672,
+                "domainLookupStart": 1.5,
+                "domainLookupEnd": 1.5999994277954102,
+                "connectStart": 1.5999994277954102,
+                "secureConnectionStart": 0,
+                "connectEnd": 1.7999992370605469,
+                "requestStart": 2,
+                "responseStart": 2.5,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 2.5,
+                "responseEnd": 2.8999996185302734,
+                "transferSize": 1216,
+                "encodedBodySize": 916,
+                "decodedBodySize": 916,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 19.299999237060547,
+                "domContentLoadedEventStart": 20,
+                "domContentLoadedEventEnd": 20.899999618530273,
+                "domComplete": 21.59999942779541,
+                "loadEventStart": 21.59999942779541,
+                "loadEventEnd": 21.59999942779541,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ]
+      },
+      "warm": {
+        "obscura": [
+          {
+            "wallMs": 26.020658999999796,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 4,
+              "domContentLoadedEventEnd": 17,
+              "loadEventEnd": 17,
+              "raw": {
+                "navigationStart": 1796060019338,
+                "fetchStart": 1796060019338,
+                "responseEnd": 1796060019342,
+                "domLoading": 1796060019342,
+                "domInteractive": 1796060019354,
+                "domContentLoadedEventStart": 1796060019354,
+                "domContentLoadedEventEnd": 1796060019355,
+                "domComplete": 1796060019355,
+                "loadEventStart": 1796060019355,
+                "loadEventEnd": 1796060019355
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ],
+        "chromium": [
+          {
+            "wallMs": 36.72390899999846,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 3,
+              "responseEnd": 3.59999942779541,
+              "domContentLoadedEventEnd": 33.5,
+              "loadEventEnd": 33.5,
+              "raw": {
+                "name": "http://127.0.0.1:45059/light.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 33.5,
+                "navigationId": 8031,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.19999980926513672,
+                "domainLookupStart": 1.5999994277954102,
+                "domainLookupEnd": 1.5999994277954102,
+                "connectStart": 1.5999994277954102,
+                "secureConnectionStart": 0,
+                "connectEnd": 1.8000001907348633,
+                "requestStart": 2,
+                "responseStart": 3,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 3,
+                "responseEnd": 3.59999942779541,
+                "transferSize": 1216,
+                "encodedBodySize": 916,
+                "decodedBodySize": 916,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 13.59999942779541,
+                "domContentLoadedEventStart": 32.59999942779541,
+                "domContentLoadedEventEnd": 33.5,
+                "domComplete": 33.5,
+                "loadEventStart": 33.5,
+                "loadEventEnd": 33.5,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "check": {
+              "title": "Login (light fixture)",
+              "elements": 24,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ]
+      }
+    },
+    "heavy": {
+      "runs": {
+        "obscura": [
+          {
+            "wallMs": 114.38072199999806,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 1,
+              "domContentLoadedEventEnd": 109,
+              "loadEventEnd": 109,
+              "raw": {
+                "navigationStart": 1796060024783,
+                "fetchStart": 1796060024783,
+                "responseEnd": 1796060024784,
+                "domLoading": 1796060024784,
+                "domInteractive": 1796060024892,
+                "domContentLoadedEventStart": 1796060024892,
+                "domContentLoadedEventEnd": 1796060024892,
+                "domComplete": 1796060024892,
+                "loadEventStart": 1796060024892,
+                "loadEventEnd": 1796060024892
+              }
+            },
+            "mem": {
+              "rssMb": 55.6,
+              "pssMb": 54.7,
+              "processes": 1
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 115.70469400000002,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 2,
+              "domContentLoadedEventEnd": 110,
+              "loadEventEnd": 110,
+              "raw": {
+                "navigationStart": 1796060025991,
+                "fetchStart": 1796060025991,
+                "responseEnd": 1796060025993,
+                "domLoading": 1796060025993,
+                "domInteractive": 1796060026101,
+                "domContentLoadedEventStart": 1796060026101,
+                "domContentLoadedEventEnd": 1796060026101,
+                "domComplete": 1796060026101,
+                "loadEventStart": 1796060026101,
+                "loadEventEnd": 1796060026101
+              }
+            },
+            "mem": {
+              "rssMb": 55.3,
+              "pssMb": 54.5,
+              "processes": 1
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 115.53328899999906,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 1,
+              "domContentLoadedEventEnd": 110,
+              "loadEventEnd": 111,
+              "raw": {
+                "navigationStart": 1796060029924,
+                "fetchStart": 1796060029924,
+                "responseEnd": 1796060029925,
+                "domLoading": 1796060029925,
+                "domInteractive": 1796060030034,
+                "domContentLoadedEventStart": 1796060030034,
+                "domContentLoadedEventEnd": 1796060030034,
+                "domComplete": 1796060030034,
+                "loadEventStart": 1796060030034,
+                "loadEventEnd": 1796060030035
+              }
+            },
+            "mem": {
+              "rssMb": 55.2,
+              "pssMb": 54.4,
+              "processes": 1
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 112.54246399999829,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 1,
+              "domContentLoadedEventEnd": 108,
+              "loadEventEnd": 108,
+              "raw": {
+                "navigationStart": 1796060031133,
+                "fetchStart": 1796060031133,
+                "responseEnd": 1796060031134,
+                "domLoading": 1796060031134,
+                "domInteractive": 1796060031240,
+                "domContentLoadedEventStart": 1796060031240,
+                "domContentLoadedEventEnd": 1796060031241,
+                "domComplete": 1796060031241,
+                "loadEventStart": 1796060031241,
+                "loadEventEnd": 1796060031241
+              }
+            },
+            "mem": {
+              "rssMb": 56.5,
+              "pssMb": 55.7,
+              "processes": 1
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 115.71365099999821,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 1,
+              "domContentLoadedEventEnd": 111,
+              "loadEventEnd": 111,
+              "raw": {
+                "navigationStart": 1796060035017,
+                "fetchStart": 1796060035017,
+                "responseEnd": 1796060035018,
+                "domLoading": 1796060035018,
+                "domInteractive": 1796060035127,
+                "domContentLoadedEventStart": 1796060035128,
+                "domContentLoadedEventEnd": 1796060035128,
+                "domComplete": 1796060035128,
+                "loadEventStart": 1796060035128,
+                "loadEventEnd": 1796060035128
+              }
+            },
+            "mem": {
+              "rssMb": 55.2,
+              "pssMb": 54.3,
+              "processes": 1
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ],
+        "chromium": [
+          {
+            "wallMs": 222.85899599999902,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 3.1000003814697266,
+              "responseEnd": 3.700000762939453,
+              "domContentLoadedEventEnd": 219.5,
+              "loadEventEnd": 219.5,
+              "raw": {
+                "name": "http://127.0.0.1:45059/heavy.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 219.5,
+                "navigationId": 259,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.20000076293945312,
+                "domainLookupStart": 2,
+                "domainLookupEnd": 2.1000003814697266,
+                "connectStart": 2.1000003814697266,
+                "secureConnectionStart": 0,
+                "connectEnd": 2.3000001907348633,
+                "requestStart": 2.40000057220459,
+                "responseStart": 3.1000003814697266,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 3.1000003814697266,
+                "responseEnd": 3.700000762939453,
+                "transferSize": 68879,
+                "encodedBodySize": 68579,
+                "decodedBodySize": 68579,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 219.4000005722046,
+                "domContentLoadedEventStart": 219.4000005722046,
+                "domContentLoadedEventEnd": 219.5,
+                "domComplete": 219.5,
+                "loadEventStart": 219.5,
+                "loadEventEnd": 219.5,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "mem": {
+              "rssMb": 471,
+              "pssMb": 239,
+              "processes": 6
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 193.1754660000006,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 3.1000003814697266,
+              "responseEnd": 3.6000003814697266,
+              "domContentLoadedEventEnd": 190,
+              "loadEventEnd": 190.10000038146973,
+              "raw": {
+                "name": "http://127.0.0.1:45059/heavy.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 190.10000038146973,
+                "navigationId": 1679,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.3000001907348633,
+                "domainLookupStart": 1.7000007629394531,
+                "domainLookupEnd": 1.7000007629394531,
+                "connectStart": 1.7000007629394531,
+                "secureConnectionStart": 0,
+                "connectEnd": 1.9000005722045898,
+                "requestStart": 2.1000003814697266,
+                "responseStart": 3.1000003814697266,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 3.1000003814697266,
+                "responseEnd": 3.6000003814697266,
+                "transferSize": 68879,
+                "encodedBodySize": 68579,
+                "decodedBodySize": 68579,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 189.9000005722046,
+                "domContentLoadedEventStart": 189.9000005722046,
+                "domContentLoadedEventEnd": 190,
+                "domComplete": 190.10000038146973,
+                "loadEventStart": 190.10000038146973,
+                "loadEventEnd": 190.10000038146973,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "mem": {
+              "rssMb": 458.5,
+              "pssMb": 226.3,
+              "processes": 6
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 66.69887899999958,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 2.8000001907348633,
+              "responseEnd": 3.40000057220459,
+              "domContentLoadedEventEnd": 46.40000057220459,
+              "loadEventEnd": 63.69999980926514,
+              "raw": {
+                "name": "http://127.0.0.1:45059/heavy.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 63.69999980926514,
+                "navigationId": 5338,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.40000057220458984,
+                "domainLookupStart": 1.5,
+                "domainLookupEnd": 1.6000003814697266,
+                "connectStart": 1.6000003814697266,
+                "secureConnectionStart": 0,
+                "connectEnd": 1.8000001907348633,
+                "requestStart": 2.1000003814697266,
+                "responseStart": 2.8000001907348633,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 2.8000001907348633,
+                "responseEnd": 3.40000057220459,
+                "transferSize": 68879,
+                "encodedBodySize": 68579,
+                "decodedBodySize": 68579,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 46.30000019073486,
+                "domContentLoadedEventStart": 46.30000019073486,
+                "domContentLoadedEventEnd": 46.40000057220459,
+                "domComplete": 63.60000038146973,
+                "loadEventStart": 63.69999980926514,
+                "loadEventEnd": 63.69999980926514,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "mem": {
+              "rssMb": 471.2,
+              "pssMb": 238.8,
+              "processes": 6
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 190.56083800000124,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 2.8000001907348633,
+              "responseEnd": 3.40000057220459,
+              "domContentLoadedEventEnd": 186.80000019073486,
+              "loadEventEnd": 186.9000005722046,
+              "raw": {
+                "name": "http://127.0.0.1:45059/heavy.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 186.9000005722046,
+                "navigationId": 1248,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.20000076293945312,
+                "domainLookupStart": 1.8000001907348633,
+                "domainLookupEnd": 1.9000005722045898,
+                "connectStart": 1.9000005722045898,
+                "secureConnectionStart": 0,
+                "connectEnd": 2.1000003814697266,
+                "requestStart": 2.3000001907348633,
+                "responseStart": 2.8000001907348633,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 2.8000001907348633,
+                "responseEnd": 3.40000057220459,
+                "transferSize": 68879,
+                "encodedBodySize": 68579,
+                "decodedBodySize": 68579,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 186.60000038146973,
+                "domContentLoadedEventStart": 186.60000038146973,
+                "domContentLoadedEventEnd": 186.80000019073486,
+                "domComplete": 186.80000019073486,
+                "loadEventStart": 186.9000005722046,
+                "loadEventEnd": 186.9000005722046,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "mem": {
+              "rssMb": 458,
+              "pssMb": 226.8,
+              "processes": 6
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 192.89005800000086,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 2.8999996185302734,
+              "responseEnd": 3.3999996185302734,
+              "domContentLoadedEventEnd": 188.69999980926514,
+              "loadEventEnd": 188.79999923706055,
+              "raw": {
+                "name": "http://127.0.0.1:45059/heavy.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 188.79999923706055,
+                "navigationId": 4419,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.19999980926513672,
+                "domainLookupStart": 1.5999994277954102,
+                "domainLookupEnd": 1.6999998092651367,
+                "connectStart": 1.6999998092651367,
+                "secureConnectionStart": 0,
+                "connectEnd": 1.8999996185302734,
+                "requestStart": 2.09999942779541,
+                "responseStart": 2.8999996185302734,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 2.8999996185302734,
+                "responseEnd": 3.3999996185302734,
+                "transferSize": 68879,
+                "encodedBodySize": 68579,
+                "decodedBodySize": 68579,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 188.69999980926514,
+                "domContentLoadedEventStart": 188.69999980926514,
+                "domContentLoadedEventEnd": 188.69999980926514,
+                "domComplete": 188.79999923706055,
+                "loadEventStart": 188.79999923706055,
+                "loadEventEnd": 188.79999923706055,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "mem": {
+              "rssMb": 459.1,
+              "pssMb": 226.7,
+              "processes": 6
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ]
+      },
+      "warm": {
+        "obscura": [
+          {
+            "wallMs": 116.6007410000002,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 1,
+              "domContentLoadedEventEnd": 111,
+              "loadEventEnd": 111,
+              "raw": {
+                "navigationStart": 1796060020866,
+                "fetchStart": 1796060020866,
+                "responseEnd": 1796060020867,
+                "domLoading": 1796060020867,
+                "domInteractive": 1796060020977,
+                "domContentLoadedEventStart": 1796060020977,
+                "domContentLoadedEventEnd": 1796060020977,
+                "domComplete": 1796060020977,
+                "loadEventStart": 1796060020977,
+                "loadEventEnd": 1796060020977
+              }
+            },
+            "mem": {
+              "rssMb": 55.2,
+              "pssMb": 54.3,
+              "processes": 1
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ],
+        "chromium": [
+          {
+            "wallMs": 191.7537740000007,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 2.6999998092651367,
+              "responseEnd": 3.40000057220459,
+              "domContentLoadedEventEnd": 189.19999980926514,
+              "loadEventEnd": 189.30000019073486,
+              "raw": {
+                "name": "http://127.0.0.1:45059/heavy.html",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 189.30000019073486,
+                "navigationId": 7517,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "http/1.1",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.19999980926513672,
+                "domainLookupStart": 1.4000005722045898,
+                "domainLookupEnd": 1.4000005722045898,
+                "connectStart": 1.4000005722045898,
+                "secureConnectionStart": 0,
+                "connectEnd": 1.6999998092651367,
+                "requestStart": 1.8000001907348633,
+                "responseStart": 2.6999998092651367,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 2.6999998092651367,
+                "responseEnd": 3.40000057220459,
+                "transferSize": 68879,
+                "encodedBodySize": 68579,
+                "decodedBodySize": 68579,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 189.10000038146973,
+                "domContentLoadedEventStart": 189.10000038146973,
+                "domContentLoadedEventEnd": 189.19999980926514,
+                "domComplete": 189.19999980926514,
+                "loadEventStart": 189.30000019073486,
+                "loadEventEnd": 189.30000019073486,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "mem": {
+              "rssMb": 459,
+              "pssMb": 226.7,
+              "processes": 6
+            },
+            "check": {
+              "title": "Catalog (heavy fixture)",
+              "elements": 5111,
+              "orderRows": 250,
+              "buttons": 500,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ]
+      }
+    },
+    "parallel": {
+      "results": {
+        "obscura:1": {
+          "runs": [
+            {
+              "wallMs": 151.94731500000125,
+              "peakContainerMb": 132.2,
+              "peakAnonMb": 127.1,
+              "baselineContainerMb": 115,
+              "loadedTreeRssMb": 54.7,
+              "failures": []
+            },
+            {
+              "wallMs": 155.87626799999998,
+              "peakContainerMb": 132.1,
+              "peakAnonMb": 126.7,
+              "baselineContainerMb": 115.8,
+              "loadedTreeRssMb": 54.3,
+              "failures": []
+            },
+            {
+              "wallMs": 156.33011200000328,
+              "peakContainerMb": 131.8,
+              "peakAnonMb": 126.7,
+              "baselineContainerMb": 115.1,
+              "loadedTreeRssMb": 54.3,
+              "failures": []
+            },
+            {
+              "wallMs": 151.6208719999995,
+              "peakContainerMb": 132.1,
+              "peakAnonMb": 126.7,
+              "baselineContainerMb": 115.3,
+              "loadedTreeRssMb": 54.3,
+              "failures": []
+            },
+            {
+              "wallMs": 156.49691300000268,
+              "peakContainerMb": 132.6,
+              "peakAnonMb": 127.2,
+              "baselineContainerMb": 115.3,
+              "loadedTreeRssMb": 54.8,
+              "failures": []
+            }
+          ],
+          "warm": [
+            {
+              "wallMs": 155.77218699999867,
+              "peakContainerMb": 131.7,
+              "peakAnonMb": 126.6,
+              "baselineContainerMb": 114.6,
+              "loadedTreeRssMb": 54.4,
+              "failures": []
+            }
+          ]
+        },
+        "chromium:1": {
+          "runs": [
+            {
+              "wallMs": 282.7788130000008,
+              "peakContainerMb": 210.4,
+              "peakAnonMb": 195.2,
+              "baselineContainerMb": 115.1,
+              "loadedTreeRssMb": 454.4,
+              "failures": []
+            },
+            {
+              "wallMs": 283.9283030000006,
+              "peakContainerMb": 211.6,
+              "peakAnonMb": 195.8,
+              "baselineContainerMb": 115.1,
+              "loadedTreeRssMb": 454.5,
+              "failures": []
+            },
+            {
+              "wallMs": 315.6954489999989,
+              "peakContainerMb": 218.5,
+              "peakAnonMb": 207.9,
+              "baselineContainerMb": 115.1,
+              "loadedTreeRssMb": 463.4,
+              "failures": []
+            },
+            {
+              "wallMs": 295.20035700000153,
+              "peakContainerMb": 211.1,
+              "peakAnonMb": 195.6,
+              "baselineContainerMb": 115.4,
+              "loadedTreeRssMb": 453.5,
+              "failures": []
+            },
+            {
+              "wallMs": 326.741022000002,
+              "peakContainerMb": 218.1,
+              "peakAnonMb": 207.6,
+              "baselineContainerMb": 115.4,
+              "loadedTreeRssMb": 462.8,
+              "failures": []
+            }
+          ],
+          "warm": [
+            {
+              "wallMs": 314.6287999999986,
+              "peakContainerMb": 216.9,
+              "peakAnonMb": 206.7,
+              "baselineContainerMb": 115.1,
+              "loadedTreeRssMb": 462.3,
+              "failures": []
+            }
+          ]
+        },
+        "obscura:5": {
+          "runs": [
+            {
+              "wallMs": 286.83672600000136,
+              "peakContainerMb": 207.7,
+              "peakAnonMb": 198.7,
+              "baselineContainerMb": 115.6,
+              "loadedTreeRssMb": 277.8,
+              "failures": []
+            },
+            {
+              "wallMs": 438.5985209999999,
+              "peakContainerMb": 204.5,
+              "peakAnonMb": 196,
+              "baselineContainerMb": 116,
+              "loadedTreeRssMb": 274.6,
+              "failures": []
+            },
+            {
+              "wallMs": 640.312973,
+              "peakContainerMb": 206,
+              "peakAnonMb": 196.9,
+              "baselineContainerMb": 115.5,
+              "loadedTreeRssMb": 276,
+              "failures": []
+            },
+            {
+              "wallMs": 554.8642959999997,
+              "peakContainerMb": 206.5,
+              "peakAnonMb": 197,
+              "baselineContainerMb": 116.1,
+              "loadedTreeRssMb": 275.9,
+              "failures": []
+            },
+            {
+              "wallMs": 285.7144379999954,
+              "peakContainerMb": 208.1,
+              "peakAnonMb": 199.3,
+              "baselineContainerMb": 116.6,
+              "loadedTreeRssMb": 279.5,
+              "failures": []
+            }
+          ],
+          "warm": [
+            {
+              "wallMs": 272.2802840000004,
+              "peakContainerMb": 205.2,
+              "peakAnonMb": 196.5,
+              "baselineContainerMb": 115.2,
+              "loadedTreeRssMb": 275.7,
+              "failures": []
+            }
+          ]
+        },
+        "chromium:5": {
+          "runs": [
+            {
+              "wallMs": 694.7920300000042,
+              "peakContainerMb": 643.6,
+              "peakAnonMb": 587.1,
+              "baselineContainerMb": 115.3,
+              "loadedTreeRssMb": 2324.1,
+              "failures": []
+            },
+            {
+              "wallMs": 1133.654591999999,
+              "peakContainerMb": 618.1,
+              "peakAnonMb": 561.2,
+              "baselineContainerMb": 115.7,
+              "loadedTreeRssMb": 2291.7,
+              "failures": []
+            },
+            {
+              "wallMs": 1030.554207000001,
+              "peakContainerMb": 604.9,
+              "peakAnonMb": 548.6,
+              "baselineContainerMb": 115.7,
+              "loadedTreeRssMb": 2278.8,
+              "failures": []
+            },
+            {
+              "wallMs": 1317.753377000001,
+              "peakContainerMb": 631.1,
+              "peakAnonMb": 573.9,
+              "baselineContainerMb": 116.6,
+              "loadedTreeRssMb": 2308.8,
+              "failures": []
+            },
+            {
+              "wallMs": 1066.3187869999965,
+              "peakContainerMb": 598.9,
+              "peakAnonMb": 536.9,
+              "baselineContainerMb": 116.1,
+              "loadedTreeRssMb": 2273.2,
+              "failures": []
+            }
+          ],
+          "warm": [
+            {
+              "wallMs": 688.469176999999,
+              "peakContainerMb": 612,
+              "peakAnonMb": 559.7,
+              "baselineContainerMb": 116.7,
+              "loadedTreeRssMb": 2291.3,
+              "failures": []
+            }
+          ]
+        },
+        "obscura:10": {
+          "runs": [
+            {
+              "wallMs": 561.6013919999968,
+              "peakContainerMb": 306.1,
+              "peakAnonMb": 292.1,
+              "baselineContainerMb": 117.9,
+              "loadedTreeRssMb": 558.3,
+              "failures": []
+            },
+            {
+              "wallMs": 502.8683799999999,
+              "peakContainerMb": 307.7,
+              "peakAnonMb": 293.8,
+              "baselineContainerMb": 118.9,
+              "loadedTreeRssMb": 558.1,
+              "failures": []
+            },
+            {
+              "wallMs": 514.3470359999992,
+              "peakContainerMb": 330.8,
+              "peakAnonMb": 316.3,
+              "baselineContainerMb": 142.8,
+              "loadedTreeRssMb": 558.6,
+              "failures": []
+            },
+            {
+              "wallMs": 498.90282599999773,
+              "peakContainerMb": 329.3,
+              "peakAnonMb": 314.7,
+              "baselineContainerMb": 143.5,
+              "loadedTreeRssMb": 556.7,
+              "failures": []
+            },
+            {
+              "wallMs": 551.5678289999996,
+              "peakContainerMb": 332.3,
+              "peakAnonMb": 317.5,
+              "baselineContainerMb": 143.9,
+              "loadedTreeRssMb": 559.1,
+              "failures": []
+            }
+          ],
+          "warm": [
+            {
+              "wallMs": 611.1631280000001,
+              "peakContainerMb": 296.7,
+              "peakAnonMb": 283.3,
+              "baselineContainerMb": 114.1,
+              "loadedTreeRssMb": 553.3,
+              "failures": []
+            }
+          ]
+        },
+        "chromium:10": {
+          "runs": [
+            {
+              "wallMs": 1363.7190029999983,
+              "peakContainerMb": 1150.5,
+              "peakAnonMb": 1037.7,
+              "baselineContainerMb": 117.1,
+              "loadedTreeRssMb": 4620.6,
+              "failures": []
+            },
+            {
+              "wallMs": 1324.695995999995,
+              "peakContainerMb": 1139.3,
+              "peakAnonMb": 1024.3,
+              "baselineContainerMb": 123.1,
+              "loadedTreeRssMb": 4590.8,
+              "failures": []
+            },
+            {
+              "wallMs": 1350.0952490000054,
+              "peakContainerMb": 1149.1,
+              "peakAnonMb": 1033.9,
+              "baselineContainerMb": 130,
+              "loadedTreeRssMb": 4591.5,
+              "failures": []
+            },
+            {
+              "wallMs": 1352.8743520000062,
+              "peakContainerMb": 1191.4,
+              "peakAnonMb": 1075.7,
+              "baselineContainerMb": 143.9,
+              "loadedTreeRssMb": 4629.3,
+              "failures": []
+            },
+            {
+              "wallMs": 1341.3980559999982,
+              "peakContainerMb": 1167.6,
+              "peakAnonMb": 1052.8,
+              "baselineContainerMb": 144.1,
+              "loadedTreeRssMb": 4613.8,
+              "failures": []
+            }
+          ],
+          "warm": [
+            {
+              "wallMs": 1349.9614470000015,
+              "peakContainerMb": 1144.3,
+              "peakAnonMb": 1035.7,
+              "baselineContainerMb": 114.5,
+              "loadedTreeRssMb": 4611.3,
+              "failures": []
+            }
+          ]
+        }
+      },
+      "stopped": {}
+    },
+    "remote": {
+      "runs": {
+        "obscura": [
+          {
+            "wallMs": 4195.841411000001,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 857,
+              "domContentLoadedEventEnd": 4189,
+              "loadEventEnd": 4189,
+              "raw": {
+                "navigationStart": 1796060077535,
+                "fetchStart": 1796060077535,
+                "responseEnd": 1796060078392,
+                "domLoading": 1796060078392,
+                "domInteractive": 1796060081723,
+                "domContentLoadedEventStart": 1796060081723,
+                "domContentLoadedEventEnd": 1796060081724,
+                "domComplete": 1796060081724,
+                "loadEventStart": 1796060081724,
+                "loadEventEnd": 1796060081724
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 4198.891757999998,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 853,
+              "domContentLoadedEventEnd": 4192,
+              "loadEventEnd": 4192,
+              "raw": {
+                "navigationStart": 1796060081998,
+                "fetchStart": 1796060081998,
+                "responseEnd": 1796060082851,
+                "domLoading": 1796060082851,
+                "domInteractive": 1796060086189,
+                "domContentLoadedEventStart": 1796060086189,
+                "domContentLoadedEventEnd": 1796060086190,
+                "domComplete": 1796060086190,
+                "loadEventStart": 1796060086190,
+                "loadEventEnd": 1796060086190
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 5650.031217999989,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 848,
+              "domContentLoadedEventEnd": 5643,
+              "loadEventEnd": 5643,
+              "raw": {
+                "navigationStart": 1796060093985,
+                "fetchStart": 1796060093985,
+                "responseEnd": 1796060094833,
+                "domLoading": 1796060094833,
+                "domInteractive": 1796060099627,
+                "domContentLoadedEventStart": 1796060099627,
+                "domContentLoadedEventEnd": 1796060099628,
+                "domComplete": 1796060099628,
+                "loadEventStart": 1796060099628,
+                "loadEventEnd": 1796060099628
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 5891.661487000005,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 873,
+              "domContentLoadedEventEnd": 5885,
+              "loadEventEnd": 5885,
+              "raw": {
+                "navigationStart": 1796060101732,
+                "fetchStart": 1796060101732,
+                "responseEnd": 1796060102605,
+                "domLoading": 1796060102605,
+                "domInteractive": 1796060107616,
+                "domContentLoadedEventStart": 1796060107616,
+                "domContentLoadedEventEnd": 1796060107617,
+                "domComplete": 1796060107617,
+                "loadEventStart": 1796060107617,
+                "loadEventEnd": 1796060107617
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 4441.304715999999,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 858,
+              "domContentLoadedEventEnd": 4434,
+              "loadEventEnd": 4434,
+              "raw": {
+                "navigationStart": 1796060116356,
+                "fetchStart": 1796060116356,
+                "responseEnd": 1796060117214,
+                "domLoading": 1796060117214,
+                "domInteractive": 1796060120789,
+                "domContentLoadedEventStart": 1796060120789,
+                "domContentLoadedEventEnd": 1796060120790,
+                "domComplete": 1796060120790,
+                "loadEventStart": 1796060120790,
+                "loadEventEnd": 1796060120790
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ],
+        "chromium": [
+          {
+            "wallMs": 7810.070820000001,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 627.5,
+              "responseEnd": 628.6000003814697,
+              "domContentLoadedEventEnd": 7186.89999961853,
+              "loadEventEnd": 7806.800000190735,
+              "raw": {
+                "name": "https://the-internet.herokuapp.com/login",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 7806.800000190735,
+                "navigationId": 1755,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "h2",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.19999980926513672,
+                "domainLookupStart": 1.6000003814697266,
+                "domainLookupEnd": 2.8000001907348633,
+                "connectStart": 2.8000001907348633,
+                "secureConnectionStart": 207.30000019073486,
+                "connectEnd": 418.80000019073486,
+                "requestStart": 419,
+                "responseStart": 627.5,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 627.5,
+                "responseEnd": 628.6000003814697,
+                "transferSize": 3032,
+                "encodedBodySize": 2732,
+                "decodedBodySize": 2732,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 7186.10000038147,
+                "domContentLoadedEventStart": 7186.10000038147,
+                "domContentLoadedEventEnd": 7186.89999961853,
+                "domComplete": 7806.699999809265,
+                "loadEventStart": 7806.699999809265,
+                "loadEventEnd": 7806.800000190735,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "low"
+                }
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 2721.257316999996,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 569.5,
+              "responseEnd": 570.5,
+              "domContentLoadedEventEnd": 2518.800000190735,
+              "loadEventEnd": 2718.5,
+              "raw": {
+                "name": "https://the-internet.herokuapp.com/login",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 2718.5,
+                "navigationId": 2932,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "h2",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.3000001907348633,
+                "domainLookupStart": 1.8000001907348633,
+                "domainLookupEnd": 3.5,
+                "connectStart": 3.5,
+                "secureConnectionStart": 189.60000038146973,
+                "connectEnd": 382.5,
+                "requestStart": 382.80000019073486,
+                "responseStart": 569.5,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 569.5,
+                "responseEnd": 570.5,
+                "transferSize": 3032,
+                "encodedBodySize": 2732,
+                "decodedBodySize": 2732,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 2517.800000190735,
+                "domContentLoadedEventStart": 2517.800000190735,
+                "domContentLoadedEventEnd": 2518.800000190735,
+                "domComplete": 2718.5,
+                "loadEventStart": 2718.5,
+                "loadEventEnd": 2718.5,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 4567.311090999996,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 625.5999994277954,
+              "responseEnd": 626.8000001907349,
+              "domContentLoadedEventEnd": 4348.5,
+              "loadEventEnd": 4564.5,
+              "raw": {
+                "name": "https://the-internet.herokuapp.com/login",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 4564.5,
+                "navigationId": 6242,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "h2",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.3000001907348633,
+                "domainLookupStart": 2.3000001907348633,
+                "domainLookupEnd": 4.199999809265137,
+                "connectStart": 4.199999809265137,
+                "secureConnectionStart": 209.30000019073486,
+                "connectEnd": 420.5,
+                "requestStart": 420.80000019073486,
+                "responseStart": 625.5999994277954,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 625.5999994277954,
+                "responseEnd": 626.8000001907349,
+                "transferSize": 3032,
+                "encodedBodySize": 2732,
+                "decodedBodySize": 2732,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 4347.599999427795,
+                "domContentLoadedEventStart": 4347.699999809265,
+                "domContentLoadedEventEnd": 4348.5,
+                "domComplete": 4564.5,
+                "loadEventStart": 4564.5,
+                "loadEventEnd": 4564.5,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 3099.6014139999897,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 616,
+              "responseEnd": 617.1000003814697,
+              "domContentLoadedEventEnd": 2885,
+              "loadEventEnd": 3094.8999996185303,
+              "raw": {
+                "name": "https://the-internet.herokuapp.com/login",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 3094.8999996185303,
+                "navigationId": 5327,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "h2",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.3000001907348633,
+                "domainLookupStart": 1.3999996185302734,
+                "domainLookupEnd": 2.6999998092651367,
+                "connectStart": 2.6999998092651367,
+                "secureConnectionStart": 205.10000038146973,
+                "connectEnd": 413.69999980926514,
+                "requestStart": 414,
+                "responseStart": 616,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 616,
+                "responseEnd": 617.1000003814697,
+                "transferSize": 3032,
+                "encodedBodySize": 2732,
+                "decodedBodySize": 2732,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 2884.1000003814697,
+                "domContentLoadedEventStart": 2884.1000003814697,
+                "domContentLoadedEventEnd": 2885,
+                "domComplete": 3094.800000190735,
+                "loadEventStart": 3094.800000190735,
+                "loadEventEnd": 3094.8999996185303,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "low"
+                }
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          },
+          {
+            "wallMs": 2862.4469839999947,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 569.1999998092651,
+              "responseEnd": 570.5,
+              "domContentLoadedEventEnd": 2661,
+              "loadEventEnd": 2859.3999996185303,
+              "raw": {
+                "name": "https://the-internet.herokuapp.com/login",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 2859.3999996185303,
+                "navigationId": 9222,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "h2",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.19999980926513672,
+                "domainLookupStart": 1.8999996185302734,
+                "domainLookupEnd": 3.1999998092651367,
+                "connectStart": 3.1999998092651367,
+                "secureConnectionStart": 189.10000038146973,
+                "connectEnd": 382.30000019073486,
+                "requestStart": 382.6000003814697,
+                "responseStart": 569.1999998092651,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 569.1999998092651,
+                "responseEnd": 570.5,
+                "transferSize": 3032,
+                "encodedBodySize": 2732,
+                "decodedBodySize": 2732,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 2659.699999809265,
+                "domContentLoadedEventStart": 2659.699999809265,
+                "domContentLoadedEventEnd": 2661,
+                "domComplete": 2859.3999996185303,
+                "loadEventStart": 2859.3999996185303,
+                "loadEventEnd": 2859.3999996185303,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "high"
+                }
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ]
+      },
+      "warm": {
+        "obscura": [
+          {
+            "wallMs": 4073.590462999993,
+            "nav": {
+              "api": "performance.timing (legacy)",
+              "responseStart": 0,
+              "responseEnd": 965,
+              "domContentLoadedEventEnd": 4067,
+              "loadEventEnd": 4067,
+              "raw": {
+                "navigationStart": 1796060062415,
+                "fetchStart": 1796060062415,
+                "responseEnd": 1796060063380,
+                "domLoading": 1796060063380,
+                "domInteractive": 1796060066481,
+                "domContentLoadedEventStart": 1796060066481,
+                "domContentLoadedEventEnd": 1796060066482,
+                "domComplete": 1796060066482,
+                "loadEventStart": 1796060066482,
+                "loadEventEnd": 1796060066482
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ],
+        "chromium": [
+          {
+            "wallMs": 2694.652371999997,
+            "nav": {
+              "api": "PerformanceNavigationTiming",
+              "responseStart": 580.6999998092651,
+              "responseEnd": 581.8999996185303,
+              "domContentLoadedEventEnd": 2492.5,
+              "loadEventEnd": 2691.7999992370605,
+              "raw": {
+                "name": "https://the-internet.herokuapp.com/login",
+                "entryType": "navigation",
+                "startTime": 0,
+                "duration": 2691.7999992370605,
+                "navigationId": 2543,
+                "initiatorType": "navigation",
+                "deliveryType": "",
+                "nextHopProtocol": "h2",
+                "renderBlockingStatus": "non-blocking",
+                "contentType": "text/html",
+                "contentEncoding": "",
+                "workerStart": 0,
+                "workerRouterEvaluationStart": 0,
+                "workerCacheLookupStart": 0,
+                "workerMatchedRouterSource": "",
+                "workerFinalRouterSource": "",
+                "workerMatchedSourceType": "",
+                "workerFinalSourceType": "",
+                "redirectStart": 0,
+                "redirectEnd": 0,
+                "fetchStart": 0.19999980926513672,
+                "domainLookupStart": 1.8999996185302734,
+                "domainLookupEnd": 3,
+                "connectStart": 3,
+                "secureConnectionStart": 188.79999923706055,
+                "connectEnd": 393.69999980926514,
+                "requestStart": 394.0999994277954,
+                "responseStart": 580.6999998092651,
+                "firstInterimResponseStart": 0,
+                "finalResponseHeadersStart": 580.6999998092651,
+                "responseEnd": 581.8999996185303,
+                "transferSize": 3032,
+                "encodedBodySize": 2732,
+                "decodedBodySize": 2732,
+                "responseStatus": 200,
+                "serverTiming": [],
+                "unloadEventStart": 0,
+                "unloadEventEnd": 0,
+                "domInteractive": 2491.5,
+                "domContentLoadedEventStart": 2491.5,
+                "domContentLoadedEventEnd": 2492.5,
+                "domComplete": 2691.7999992370605,
+                "loadEventStart": 2691.7999992370605,
+                "loadEventEnd": 2691.7999992370605,
+                "type": "navigate",
+                "redirectCount": 0,
+                "activationStart": 0,
+                "criticalCHRestart": 0,
+                "notRestoredReasons": null,
+                "confidence": {
+                  "randomizedTriggerRate": 0.4994798,
+                  "value": "low"
+                }
+              }
+            },
+            "check": {
+              "title": "The Internet",
+              "elements": 50,
+              "orderRows": 0,
+              "buttons": 1,
+              "lightJsRan": true
+            },
+            "pageErrors": []
+          }
+        ]
+      }
+    }
+  },
+  "leftovers": []
+}

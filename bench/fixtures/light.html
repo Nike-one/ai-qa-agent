@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login (light fixture)</title>
+  <link rel="stylesheet" href="light.css">
+  <script src="light.js" defer></script>
+</head>
+<body>
+  <header><a href="#" style="color:#fff">QA Fixture</a></header>
+  <main>
+    <h1>Login Page</h1>
+    <p>Use <em>tomsmith</em> / <em>SuperSecretPassword!</em> to sign in.</p>
+    <form id="login" novalidate>
+      <label for="username">Username</label>
+      <input id="username" name="username" autocomplete="username">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password">
+      <button type="submit">Login</button>
+      <div id="flash" role="alert"></div>
+    </form>
+  </main>
+  <footer>&copy; <span id="year"></span> QA Fixture</footer>
+</body>
+</html>
