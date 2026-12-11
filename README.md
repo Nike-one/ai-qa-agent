@@ -36,3 +36,5 @@ docker compose run --rm bench
 ```
 
 Compares Obscura and Chromium on startup, engine speed, RAM, parallel load (N = 1, 5, 10) and a remote page's network/processing split. The local fixtures in `bench/fixtures/` are served from 127.0.0.1 inside the container. It writes `bench/results.json` and refreshes the tables in `bench/RESULTS.md`; the verdict text there is kept. It takes about 2 minutes. Optional env vars: `BENCH_RUNS` (default 5), `BENCH_PARALLEL` (default `1,5,10`), `BENCH_MEM_GUARD` (bytes; default 87.5% of the container limit, at which a parallel run is killed and reported as aborted).
+
+Work is tracked in Jira (project AIQA).
