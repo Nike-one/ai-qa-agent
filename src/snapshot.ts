@@ -1,7 +1,9 @@
 // Phase 0: open a page with Obscura (over CDP) or Playwright's Chromium,
 // print its ARIA snapshot and save it with the page-load time.
 //
-//   BROWSER=obscura|chromium node src/snapshot.ts
+//   QA_BROWSER=obscura|chromium node src/snapshot.ts
+//
+// Not BROWSER: Codespaces and many desktops set BROWSER to a URL-opener command.
 
 import { spawn, type ChildProcess } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
@@ -19,9 +21,9 @@ const NAV_TIMEOUT_MS = 30_000;
 type BrowserKind = 'obscura' | 'chromium';
 
 function browserKind(): BrowserKind {
-  const value = (process.env.BROWSER ?? 'chromium').toLowerCase();
+  const value = (process.env.QA_BROWSER ?? 'chromium').toLowerCase();
   if (value !== 'obscura' && value !== 'chromium') {
-    throw new Error(`BROWSER must be "obscura" or "chromium", got "${value}"`);
+    throw new Error(`QA_BROWSER must be "obscura" or "chromium", got "${value}"`);
   }
   return value;
 }
