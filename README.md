@@ -39,26 +39,35 @@ Compares Obscura and Chromium on startup, engine speed, RAM, parallel load (N = 
 
 ## How this project is run
 
-This project is run the way a product team runs its work, even though one person builds it. Every change starts as a ticket in a Jira project (key `AIQA`), is built on its own branch, goes through a pull request and a review, and is closed only after it is merged to `main`. The Jira site is private, so this section shows how the work flows.
+This project is run the way a product team runs its work, even though one person builds it. Every code change starts as a ticket in a Jira project (key `AIQA`), is built on its own branch, goes through a pull request and a review, and is closed only after it is released on `main`. The Jira site is private, so this section shows how the work flows.
 
 ```mermaid
 flowchart TD
     A[To Do] --> B[In Analysis]
     B --> C[Ready for Development]
     C --> D["In Development<br/>feature branch AIQA-n-short-name"]
-    D --> E["Ready for Test<br/>PR opened, label claude-verify"]
+    D --> E["Ready For Test<br/>PR opened, label claude-verify"]
     E --> F["In Test<br/>PR reviewed against acceptance criteria"]
     F -- gaps found --> D
     F -- passes --> G["Ready for release<br/>PR merged to main"]
-    G --> H[Done]
+    G -- weekly release --> H[Done]
 ```
 
-- **Sprints:** one-week sprints, Friday to Thursday, with one release per week. For now, a release means the code is merged to `main`.
+- **Sprints:** one-week sprints, Friday to Thursday, with one release per week. For now, a release means checking that the merged code is on `main`; each released ticket then moves to Done with a release comment. Anything not yet in Ready for release carries over to the next sprint.
 - **Planning:** work is split into epics and tasks, and every task is estimated in story points. Sprint size is set by points, not by ticket count.
-- **Traceability:** the ticket key goes in the branch name, the commit message and the PR title, and the GitHub for Atlassian app links them back to the Jira ticket. See [CONTRIBUTING.md](CONTRIBUTING.md) for the exact format.
-- **Review:** when a ticket reaches Ready for Test, an AI reviewer (Claude) checks the PR against the ticket's acceptance criteria. It either comments the gaps and sends the ticket back to In Development, or merges the PR and moves the ticket to Done.
+- **Traceability:** the ticket key goes in the branch name, the commit message and the PR title, and the GitHub for Jira app links them back to the Jira ticket. See [CONTRIBUTING.md](CONTRIBUTING.md) for the exact format.
+- **Review:** a ticket in Ready For Test gets the `claude-verify` label, which asks an AI reviewer (Claude) to check the PR against the ticket's acceptance criteria. It either comments the gaps and sends the ticket back to In Development, or merges the PR, comments what it verified and moves the ticket to Ready for release.
 
-<!--
 ### Screenshots
-TODO: add Jira screenshots to docs/ (sprint board, sprint report, one ticket with its linked branch and PR) and embed them here.
--->
+
+Sprint board, with tickets moving through the workflow:
+
+![Jira sprint board](docs/jira-board.png)
+
+Sprint backlog, with each ticket's epic, status and story points:
+
+![Jira sprint backlog](docs/jira-sprint-backlog.png)
+
+One ticket (AIQA-17) with its acceptance criteria, the reviewer's comments and the linked PR:
+
+![Jira ticket with linked PR](docs/jira-ticket.png)
