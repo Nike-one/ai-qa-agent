@@ -4,8 +4,6 @@ services:
   qa:
     build:
       context: .
-      args:
-        OBSCURA_VERSION: v0.2.7
     image: ai-qa-agent:phase0
     environment:
       BROWSER: ${BROWSER:-chromium}
@@ -15,7 +13,7 @@ services:
     memswap_limit: 4g
     shm_size: 1gb
     init: true
-    # No ports published. Obscura's CDP server listens on 127.0.0.1 inside the container only.
+    # No ports published. With BROWSER=obscura (parked till Obscura 1.x), its CDP server listens on 127.0.0.1 inside the container only.
     volumes:
       - ./output:/app/output
     logging:
