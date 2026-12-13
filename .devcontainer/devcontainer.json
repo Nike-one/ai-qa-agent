@@ -1,0 +1,13 @@
+{
+  "name": "ai-qa-agent",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    // Node from package.json "engines": ">=26"
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "26"
+    },
+    // Docker inside the Codespace, for docker compose and the snapshot image
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postCreateCommand": "npm ci --no-audit --no-fund"
+}
