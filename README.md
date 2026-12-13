@@ -50,7 +50,7 @@ flowchart TD
     E --> F["In Test<br/>PR reviewed against acceptance criteria"]
     F -- gaps found --> D
     F -- passes --> G["Ready for release<br/>PR merged to main"]
-    G -- weekly release --> H[Done]
+    G -- "release check: merged code is on main" --> H[Done]
 ```
 
 - **Sprints:** one-week sprints, Friday to Thursday, with one release per week. For now, a release means checking that the merged code is on `main`; each released ticket then moves to Done with a release comment. Anything not yet in Ready for release carries over to the next sprint.
