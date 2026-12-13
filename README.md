@@ -37,4 +37,28 @@ docker compose run --rm bench
 
 Compares Obscura and Chromium on startup, engine speed, RAM, parallel load (N = 1, 5, 10) and a remote page's network/processing split. The local fixtures in `bench/fixtures/` are served from 127.0.0.1 inside the container. It writes `bench/results.json` and refreshes the tables in `bench/RESULTS.md`; the verdict text there is kept. It takes about 2 minutes. Optional env vars: `BENCH_RUNS` (default 5), `BENCH_PARALLEL` (default `1,5,10`), `BENCH_MEM_GUARD` (bytes; default 87.5% of the container limit, at which a parallel run is killed and reported as aborted).
 
-Work is tracked in Jira (project AIQA).
+## How this project is run
+
+This project is run the way a product team runs its work, even though one person builds it. Every change starts as a ticket in a Jira project (key `AIQA`), is built on its own branch, goes through a pull request and a review, and is closed only after it is merged to `main`. The Jira site is private, so this section shows how the work flows.
+
+```mermaid
+flowchart TD
+    A[To Do] --> B[In Analysis]
+    B --> C[Ready for Development]
+    C --> D["In Development<br/>feature branch AIQA-n-short-name"]
+    D --> E["Ready for Test<br/>PR opened, label claude-verify"]
+    E --> F["In Test<br/>PR reviewed against acceptance criteria"]
+    F -- gaps found --> D
+    F -- passes --> G["Ready for release<br/>PR merged to main"]
+    G --> H[Done]
+```
+
+- **Sprints:** one-week sprints, Friday to Thursday, with one release per week. For now, a release means the code is merged to `main`.
+- **Planning:** work is split into epics and tasks, and every task is estimated in story points. Sprint size is set by points, not by ticket count.
+- **Traceability:** the ticket key goes in the branch name, the commit message and the PR title, and the GitHub for Atlassian app links them back to the Jira ticket. See [CONTRIBUTING.md](CONTRIBUTING.md) for the exact format.
+- **Review:** when a ticket reaches Ready for Test, an AI reviewer (Claude) checks the PR against the ticket's acceptance criteria. It either comments the gaps and sends the ticket back to In Development, or merges the PR and moves the ticket to Done.
+
+<!--
+### Screenshots
+TODO: add Jira screenshots to docs/ (sprint board, sprint report, one ticket with its linked branch and PR) and embed them here.
+-->
