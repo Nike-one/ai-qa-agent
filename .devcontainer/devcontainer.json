@@ -7,7 +7,9 @@
       "version": "26"
     },
     // Docker inside the Codespace, for docker compose and the snapshot image
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    // Claude Code CLI in the terminal, plus the VS Code extension
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1": {}
   },
   // Create ./output as the Codespace user before compose can create it as root
   "postCreateCommand": "mkdir -p output && npm ci --no-audit --no-fund"
