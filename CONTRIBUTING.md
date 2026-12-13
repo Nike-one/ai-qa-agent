@@ -2,6 +2,20 @@
 
 Every piece of work has a Jira ticket in the AIQA project. Put the ticket key in the branch, the commit and the PR title, so the GitHub for Jira app links them to the ticket.
 
+## Branches
+
+- `main` is production. It only changes at the sprint-end release.
+- `develop` collects approved work during the sprint.
+- Cut every feature branch from `develop` and open its PR against `develop`.
+- At the end of each sprint, one release PR from `develop` to `main` is merged.
+
+```bash
+git checkout develop && git pull
+git checkout -b AIQA-<n>-short-name
+```
+
+## Naming
+
 | What      | Format                  | Example                                   |
 |-----------|-------------------------|-------------------------------------------|
 | Branch    | `AIQA-<n>-short-name`   | `AIQA-17-naming-convention`               |
