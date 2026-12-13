@@ -17,7 +17,7 @@ To bump Playwright, change the npm version and the base image tag and digest tog
 ```bash
 mkdir -p output                       # create it as your user, before compose does it as root
 docker compose build
-BROWSER=chromium docker compose run --rm qa
+QA_BROWSER=chromium docker compose run --rm qa
 docker compose run --rm qa npx tsc --noEmit   # typecheck
 ```
 
@@ -26,7 +26,7 @@ docker compose run --rm qa npx tsc --noEmit   # typecheck
 - `obscura`: parked till Obscura 1.x; the image has no Obscura binary, so this fails until it is added back. The code starts `obscura serve` on 127.0.0.1:9222 inside the container with a random per-run `OBSCURA_CDP_TOKEN`, then connects with `chromium.connectOverCDP`.
 - `chromium`: Playwright's bundled Chromium via `chromium.launch()`.
 
-The container runs as `HOST_UID:HOST_GID` (default 1001:1001). It has a 4 GB memory limit and no swap.
+The container runs as `HOST_UID:HOST_GID` (default 1000:1000, the Codespace user). On a Linux host where `id -u` is not 1000, put `HOST_UID` and `HOST_GID` in `.env` so files in `output/` stay owned by you. Docker Desktop on Mac and Windows maps ownership, so no change is needed there. It has a 4 GB memory limit and no swap.
 
 ## Benchmark (Phase 1)
 

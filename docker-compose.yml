@@ -6,14 +6,15 @@ services:
       context: .
     image: ai-qa-agent:phase0
     environment:
-      BROWSER: ${BROWSER:-chromium}
+      QA_BROWSER: ${QA_BROWSER:-chromium}
     # Run as the host user so files in ./output stay owned by you.
-    user: "${HOST_UID:-1001}:${HOST_GID:-1001}"
+    # Default 1000 matches the Codespace user and most single-user Linux and WSL setups.
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
     mem_limit: 4g
     memswap_limit: 4g
     shm_size: 1gb
     init: true
-    # No ports published. With BROWSER=obscura (parked till Obscura 1.x), its CDP server listens on 127.0.0.1 inside the container only.
+    # No ports published. With QA_BROWSER=obscura (parked till Obscura 1.x), its CDP server listens on 127.0.0.1 inside the container only.
     volumes:
       - ./output:/app/output
     logging:

@@ -9,5 +9,6 @@
     // Docker inside the Codespace, for docker compose and the snapshot image
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
-  "postCreateCommand": "npm ci --no-audit --no-fund"
+  // Create ./output as the Codespace user before compose can create it as root
+  "postCreateCommand": "mkdir -p output && npm ci --no-audit --no-fund"
 }
