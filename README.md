@@ -39,7 +39,7 @@ Compares Obscura and Chromium on startup, engine speed, RAM, parallel load (N = 
 
 ## How this project is run
 
-This project is run the way a product team runs its work, even though one person builds it. Every code change starts as a ticket in a Jira project (key `AIQA`), is built on its own branch, goes through a pull request and a review, and is closed only after it is released on `main`. The Jira site is private, so this section shows how the work flows.
+This project is run the way a product team runs its work, even though one person builds it. Every code change starts as a ticket in a Jira project (key `AIQA`), is built on its own branch, goes through a pull request and a review, and is closed only after it is merged to `main` at the end of the sprint. The Jira site is private, so this section shows how the work flows.
 
 ```mermaid
 flowchart TD
@@ -49,14 +49,14 @@ flowchart TD
     D --> E["Ready For Test<br/>PR opened, label claude-verify"]
     E --> F["In Test<br/>PR reviewed against acceptance criteria"]
     F -- gaps found --> D
-    F -- passes --> G["Ready for release<br/>PR merged to main"]
-    G -- "release check: merged code is on main" --> H[Done]
+    F -- passes --> G["Ready for release<br/>PR approved, waits for sprint end"]
+    G -- sprint-end merge to main --> H[Done]
 ```
 
-- **Sprints:** one-week sprints, Friday to Thursday, with one release per week. For now, a release means checking that the merged code is on `main`; each released ticket then moves to Done with a release comment. Anything not yet in Ready for release carries over to the next sprint.
+- **Sprints:** one-week sprints, Friday to Thursday, with one release per week. The release happens at the end of each sprint: every approved PR in Ready for release is merged to `main` one by one, and each ticket moves to Done with a release comment. A PR that has a merge conflict is skipped and reported. Anything not yet in Ready for release carries over to the next sprint.
 - **Planning:** work is split into epics and tasks, and every task is estimated in story points. Sprint size is set by points, not by ticket count.
 - **Traceability:** the ticket key goes in the branch name, the commit message and the PR title, and the GitHub for Jira app links them back to the Jira ticket. See [CONTRIBUTING.md](CONTRIBUTING.md) for the exact format.
-- **Review:** a ticket in Ready For Test gets the `claude-verify` label, which asks an AI reviewer (Claude) to check the PR against the ticket's acceptance criteria. It either comments the gaps and sends the ticket back to In Development, or merges the PR, comments what it verified and moves the ticket to Ready for release.
+- **Review:** a ticket in Ready For Test gets the `claude-verify` label, which asks an AI reviewer (Claude) to check the PR against the ticket's acceptance criteria. It either comments the gaps and sends the ticket back to In Development, or comments that the PR is approved and moves the ticket to Ready for release. It does not merge at this point; the merge waits for the end of the sprint.
 
 ### Screenshots
 
