@@ -29,3 +29,14 @@ git checkout -b AIQA-<n>-short-name
 - Use lowercase words joined by hyphens for the short name in a branch.
 
 CLAUDE.md follows the same rule (AIQA-12).
+
+## Secrets
+
+| Name                | Used for         |
+|---------------------|------------------|
+| `ANTHROPIC_API_KEY` | Claude Haiku 5.5 |
+| `OPENAI_API_KEY`    | GPT-6 Luna       |
+
+- Both are stored under the same names as Codespaces secrets (scoped to this repo only) and as repo Actions secrets.
+- `.env` is a local fallback only, for work outside Codespaces. Git ignores `.env` and `.env.*`, except `.env.example`, which must never hold real values.
+- Never put a key in a file, commit or log. If one leaks, revoke it at the provider first, then replace both secrets.
