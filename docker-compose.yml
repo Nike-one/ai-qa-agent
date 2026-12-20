@@ -7,6 +7,9 @@ services:
     image: ai-qa-agent:phase0
     environment:
       QA_BROWSER: ${QA_BROWSER:-chromium}
+      # No value here: passed through from the shell (Codespaces or Actions secret) or .env.
+      ANTHROPIC_API_KEY:
+      OPENAI_API_KEY:
     # Run as the host user so files in ./output stay owned by you.
     # Default 1000 matches the Codespace user and most single-user Linux and WSL setups.
     user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
