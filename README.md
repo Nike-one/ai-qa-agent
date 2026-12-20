@@ -8,7 +8,7 @@ Phase 0: Playwright with Chromium in one Docker image. Obscura is parked till Ob
 |---|---|
 | Obscura | Parked till Obscura 1.x, not in the image. Last used: `v0.2.7` (commit `0ecc41770da5c5300227dd83a15bfa1e5100d5d4`), prebuilt `obscura-aarch64-linux.tar.gz` (aarch64 only), sha256 `4ee0aeeb38fa8bb2cb004ba104abe1c79f1bdfd02f51672c694e8234a5ae0e5c` |
 | Base image | `mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579` (Node 26.13.1) |
-| npm | `@playwright/test` 1.65.1, `typescript` 7.0.2, `@types/node` 26.6.11 (exact, locked) |
+| npm | `@anthropic-ai/sdk` 1.23.0, `openai` 7.80.0, `@playwright/test` 1.65.1, `typescript` 7.0.2, `@types/node` 26.6.11 (exact, locked) |
 
 To bump Playwright, change the npm version and the base image tag and digest together.
 
@@ -27,6 +27,15 @@ docker compose run --rm qa npx tsc --noEmit   # typecheck
 - `chromium`: Playwright's bundled Chromium via `chromium.launch()`.
 
 The container runs as `HOST_UID:HOST_GID` (default 1000:1000, the Codespace user). On a Linux host where `id -u` is not 1000, put `HOST_UID` and `HOST_GID` in `.env` so files in `output/` stay owned by you. Docker Desktop on Mac and Windows maps ownership, so no change is needed there. It has a 4 GB memory limit and no swap.
+
+## LLM client
+
+`src/llm/client.ts` exports `complete(prompt)`, which returns the reply `text` and the `model` that answered. `LLM_PROVIDER` picks the model: `anthropic` (Claude Haiku 5.5) or `openai` (GPT-6 Luna). There is no default, and any other value is an error. Output is capped at 16,000 tokens unless the caller passes its own limit. Each attempt times out after 60 s and a failed call is retried once. Provider, model, tokens and time are logged to stderr. Keys: see [CONTRIBUTING.md](CONTRIBUTING.md#secrets).
+
+```bash
+npm test                                      # no real API calls
+docker compose run --rm qa npm run smoke:llm  # one real, paid call to each provider; ignores LLM_PROVIDER
+```
 
 ## Benchmark (Phase 1)
 
